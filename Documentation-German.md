@@ -12,7 +12,7 @@ Diese Dokumentation erklärt die **Installation, Konfiguration und Nutzung** des
 
 Die nachfolgenden Voraussetzungen müssen für den reibungslosen Betrieb des Plugins erfüllt sein.
 
-### Magento® 2
+### Shopware 6
 
 Folgende Shopware 6 Versionen werden vom Plugin unterstützt:
 
