@@ -82,10 +82,11 @@ Die Konfigurations-Einstellungen finden Sie im Shopware® 6 Adminpanel unter:
 
 Im diesem Konfigurationsbereich können folgende Einstellungen vorgenommen werden:
 
-* *Aktiviert (Enabled)*: Wählen Sie, ob das PLugin aktiv sein soll.
+* *Aktiviert (Enabled)*: Wählen Sie, ob das Plugin aktiv sein soll.
 * *Benutzername (Username)*: Geben Sie den Nutzernamen ein, den Sie von Deutsche Post Direkt erhalten haben, siehe [Zugangsdaten](#zugangsdaten).
 * *Passwort (Password)*: Geben Sie das Passwort für den o.g. Nutzer ein.
-* *Logging aktivieren (Logging enabled)*: Wenn aktiviert, wird die Kommunikation mit der *Datafactory Autocomplete* in `var/log/postdirekt_autocomplete.log` protokolliert.
+* *Hausnummern Hinweis Aktiviert (Enabled)*: Wählen Sie, ob die Straßennummern-Infobox aktiviert werden soll.
+* *Hausnummern Hinweistext (House number hint text)*: Geben Sie den Text ein, der als Infobox am Adress-Straßenfeld bei Adressvorschlagsauswahl angezeigt werden soll.
 
 Das Plugin verfügt nicht über einen Sandbox-Modus. Es sind in jedem Fall [Zugangsdaten](#zugangsdaten) erforderlich.
 

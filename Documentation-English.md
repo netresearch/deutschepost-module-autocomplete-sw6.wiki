@@ -85,7 +85,8 @@ In this configuration section, the following settings can be made:
 * *API User*: Enter the user name which you received from Deutsche Post Direkt, see [Login Credentials](#login-credentials).
 * *API Password*: Enter the password for the above user.
 * *Enable Address Autocompletion*: Select if the module should be active.
-* *Logging*: If enabled, the communication with *Datafactory Autocomplete* will be logged to `var/log/postdirekt_autocomplete.log`.
+* *House number hint Active*: Select if the house number hint should be active.
+* *House number hint text*: Enter the text which will be shown as infobox on the street address field on address suggestion selection.
 
 The plugin does not have a sandbox mode. You need valid [login credentials](#login-credentials) to use this module.
 
