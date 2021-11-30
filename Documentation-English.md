@@ -86,7 +86,13 @@ In this configuration section, the following settings can be made:
 * *API Password*: Enter the password for the above user.
 * *Enable Address Autocompletion*: Select if the module should be active.
 * *House number hint Active*: Select if the house number hint should be active.
-* *House number hint text*: Enter the text which will be shown as infobox on the street address field on address suggestion selection.
+
+The House number hint text can be maintained under
+
+> Settings → System → Plugins
+
+for the respective language. The snippet name is *postdirekt.autocomplete.housenumber_hint*.
+
 
 The plugin does not have a sandbox mode. You need valid [login credentials](#login-credentials) to use this module.
 
